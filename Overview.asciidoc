@@ -1,5 +1,3 @@
-
-== Overview
 The device will accept messages over the network
  and play them back as morse code using both the internal buzzer and ADC.
 It will also send messages to a specified address if typed in morse code
@@ -15,7 +13,7 @@ Writing a character to the driver triggers playback.
 Reading from the driver retrieves the next character
  entered using the internal button.
 
-
+image::https://github.com/cu-ecen-aeld/final-project-nintendoeats/assets/6626541/10f620ce-47f4-4563-bcc1-209ce29912c2[]
 
 ////
 [plantuml]
@@ -35,7 +33,6 @@ driver <-- Button
 ----
 ////
 
-//Include at least one block diagram showing all hardware components and interactions.
 
 == Target Build System
 I will use Buildroot.
@@ -79,4 +76,4 @@ N/A
 Adrian Hall:: Solo developer
 
 == Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/cu-ecen-aeld/final-project-nintendoeats/wiki/Schedule
