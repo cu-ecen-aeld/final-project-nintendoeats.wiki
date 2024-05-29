@@ -63,7 +63,7 @@ Specifically I will be building using buildroot,
  character device and networking.
 
 == New Content
-I will be incorporating direct hardware access to operate the buzzer.
+I will be incorporating direct hardware access to operate the buzzer and read the buttons.
 
 == Shared Material
 N/A
