@@ -69,7 +69,8 @@ I will be incorporating direct hardware access to operate the buzzer and read th
 N/A
 
 == Source Code Organization
-The Buildroot repository will be hosted here.
+The Buildroot repository will be hosted in this repo.
+The driver and networked application will be hosted here: https://github.com/nintendoeats/Morse-IP
 
 == Group Overview
 N/A
