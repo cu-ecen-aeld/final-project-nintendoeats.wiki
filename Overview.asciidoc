@@ -13,6 +13,8 @@ Writing a character to the driver triggers playback.
 Reading from the driver retrieves the next character
  entered using the internal button.
 
+This provides an exciting opportunity to take what we have learned and use it to implement an honest-to-goodness hardware driver.
+
 image::https://github.com/cu-ecen-aeld/final-project-nintendoeats/assets/6626541/10f620ce-47f4-4563-bcc1-209ce29912c2[]
 
 ////
