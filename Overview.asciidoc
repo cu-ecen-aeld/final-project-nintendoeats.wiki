@@ -1,5 +1,5 @@
 The device will accept messages over the network
- and play them back as morse code using both the internal buzzer and ADC.
+ and play them back as morse code using both the internal buzzer and DAC.
 It will also send messages to a specified address if typed in morse code
  using one of the device's buttons.
 
@@ -29,7 +29,7 @@ Ethernet <-> net
 net <-> driver
 
 driver --> Buzzer
-driver --> ADC
+driver --> DAC
 driver <-- Button
 
 ----
