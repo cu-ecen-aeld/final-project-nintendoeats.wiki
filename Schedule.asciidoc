@@ -20,18 +20,14 @@ Please use these status icons for the status column:
 
 | Sprint 1
 | ✖️
-| https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1[Buildroot setup]
-
-| Sprint 1
-| ✖️
-| https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1[Board bringup]
+| https://github.com/nintendoeats/Morse-IP/issues/1[Buildroot setup]
 
 | Sprint 2
 | ✖️
-| https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1[Driver implementation]
+| https://github.com/nintendoeats/Morse-IP/issues/2[Driver implementation]
 
 | Sprint 3
 | ✖️
-| https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1[Network application implementation]
+| https://github.com/nintendoeats/Morse-IP/issues/3[Network application implementation]
 |===
 
