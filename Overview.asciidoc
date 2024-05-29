@@ -45,15 +45,14 @@ I will use a
 
 This device features an ARM Cortex-8 based chip and 512 GB of RAM;
  more than enough to serve as a Linux platform.
-It also has an integrated screen and a variety of I/O options,
- including GPIO.
 I have one of these in my possession already.
 
 A user has already created buildroot configs to support this platform:
  https://github.com/jrspruitt/FriendlyARM_Buildroot_Support
 
 == Open Source Projects Used
-N/A
+I will be implementing the hardware interactions directly using memory access.
+No open source projects will be used.
 
 == Previously Discussed Content
 This will incorporate content related to Buildroot,
@@ -63,7 +62,7 @@ Specifically I will be building using buildroot,
  character device and networking.
 
 == New Content
-I will be incorporating direct hardware access to operate the buzzer and read the buttons.
+I will be incorporating direct hardware access to operate the buzzer and DAC, and to read the buttons.
 
 == Shared Material
 N/A
